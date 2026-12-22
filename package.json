@@ -26,6 +26,6 @@
     "nodejs"
   ],
   "dependencies": {
-    "bson": "^6.10.4"
+    "bson": "^7.3.4"
   }
 }
